@@ -1,7 +1,7 @@
 <h1 align="center">Salut, moi c'est Marouf Kane 👋</h1>
 
 <p align="center">
-  <em>Passionné de Data Science · Apprenant en Python & Algorithmique · En quête d'un mentor</em>
+  <em>Passionné de Data Science · Apprenti Python · En quête d'un mentor</em>
 </p>
 
 <p align="center">
@@ -19,8 +19,8 @@
 
 Je suis un **data enthusiast** en pleine montée en compétences, focalisé sur la data science, Python et les algorithmes. Je crois que comprendre les fondamentaux est la clé pour construire des projets solides.
 
-- 🔭 Je travaille actuellement sur mes bases en **Python** et **algorithmique**
-- 🌱 J'explore le monde de la **Data Science** (analyse de données, visualisation, ML)
+- 🔭 Je travaille actuellement sur mes bases en **Python** et **SQL**
+- 🌱 J'explore le monde de la **Data Science** (analyse de données, visualisation, ML) pour l'agroalimentaire
 - 🤝 Je cherche activement un **mentor** pour accélérer ma progression
 - 💡 Ouvert à la collaboration sur des projets data et apprentissage
 
