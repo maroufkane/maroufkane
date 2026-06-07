@@ -38,16 +38,6 @@ Je suis un **data enthusiast** en pleine montée en compétences, focalisé sur 
 
 ---
 
-## 📈 Statistiques GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=maroufkane&show_icons=true&theme=tokyonight&hide_border=true" alt="Marouf's GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maroufkane&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
----
-
 ## 🚀 Objectifs 2026
 
 - [ ] Maîtriser Python (structures de données, POO)
