@@ -1,63 +1,29 @@
-<h1 align="center">Salut, moi c'est Marouf Kane 👋</h1>
+# Marouf Kane
 
-<p align="center">
-  <em>Passionné de Data Science · Apprenti Python · En quête d'un mentor</em>
-</p>
+Étudiant en Master 2 Ingénierie des Produits et des Procédés à AgroParisTech, Université Paris-Saclay.
 
-<p align="center">
-  <a href="https://www.instagram.com/marouf_kane">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="mailto:maroufkane@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-</p>
+Je travaille sur la transformation des aliments et le génie des procédés. J'utilise le code pour calculer, analyser des données et construire des outils pour ces métiers.
 
----
+[Site](https://maroufkane.engineer) · [LinkedIn](https://www.linkedin.com/in/marouf-kane) · [E-mail](mailto:maroufkane@gmail.com) · [Instagram](https://www.instagram.com/marouf_kane)
 
-## 🙋 À propos de moi
+## Projets
 
-Je suis un **data enthusiast** en pleine montée en compétences, focalisé sur la data science, Python et les algorithmes. Je crois que comprendre les fondamentaux est la clé pour construire des projets solides.
+**[GIA Companion](https://github.com/maroufkane/gia-companion)** : calculateur de génie des procédés alimentaires. Valeur F cumulée à partir d'un relevé de température, valeur F requise, bilan massique et coût d'une recette. Angular et TypeScript.
 
-- 🔭 Je travaille actuellement sur mes bases en **Python** et **SQL**
-- 🌱 J'explore le monde de la **Data Science** (analyse de données, visualisation, ML) pour l'agroalimentaire
-- 🤝 Je cherche activement un **mentor** pour accélérer ma progression
-- 💡 Ouvert à la collaboration sur des projets data et apprentissage
+**[Portfolio](https://github.com/maroufkane/portfolio)** : code de mon site personnel. HTML, CSS et JavaScript, sans dépendance.
 
----
+## Compétences
 
-## 🛠️ Compétences & Outils
+| Domaine | Détail |
+| --- | --- |
+| Aliments | Formulation, analyses physico-chimiques et sensorielles, microbiologie |
+| Procédés | Opérations unitaires, traitement thermique, optimisation de lignes |
+| Qualité | HACCP, ISO 22000 |
+| Data | Python (Pandas, NumPy), R, bases de SQL |
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</p>
+## En ce moment
 
----
+- J'apprends la data science appliquée à l'agroalimentaire.
+- Je suis partant pour collaborer sur des projets qui relient données et aliments.
 
-## 🚀 Objectifs 2026
-
-- [ ] Maîtriser Python (structures de données, POO)
-- [ ] Terminer un projet de Data Science de A à Z
-- [ ] Contribuer à un projet open source
-- [ ] Trouver un mentor dans la data
-
----
-
-## 📫 Me contacter
-
-Tu veux discuter data, algos ou simplement échanger ? N'hésite pas !
-
-- **Instagram :** [@marouf_kane](https://www.instagram.com/marouf_kane)
-- **Email :** maroufkane@gmail.com
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=maroufkane&color=blueviolet&style=flat-square" alt="Profile views"/>
-</p>
-
-<p align="center"><em>"La progression, pas la perfection."</em></p>
+Langues : français, anglais, wolof.
